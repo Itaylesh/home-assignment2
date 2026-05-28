@@ -1,0 +1,14 @@
+# Translation — uses Google Translate's free public endpoint (no API key)
+deep-translator==1.11.4
+
+# Semantic similarity — fully local, no API key required
+sentence-transformers==3.4.1
+
+# Numerical operations for cosine similarity
+numpy==1.26.4
+
+# Pretty terminal output
+rich==13.9.4
+
+# Load .env files (optional, for custom config)
+python-dotenv==1.0.1
